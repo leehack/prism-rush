@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Prism Rush</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" aria-label="Prism Rush game"></canvas>
+
+      <div id="hud" class="panel">
+        <div class="stat">
+          <span>Score</span>
+          <strong id="score-value">0</strong>
+        </div>
+        <div class="stat">
+          <span>Combo</span>
+          <strong id="combo-value">x1.0</strong>
+        </div>
+        <div class="stat">
+          <span>Speed</span>
+          <strong id="speed-value">0.0</strong>
+        </div>
+        <div class="stat">
+          <span>Best</span>
+          <strong id="best-value">0</strong>
+        </div>
+      </div>
+
+      <div id="combo-badge" aria-live="polite">Ready</div>
+
+      <div id="start-screen" class="overlay visible">
+        <h1>Prism Rush</h1>
+        <p>
+          Drag left/right or use <kbd>A</kbd> <kbd>D</kbd> / arrow keys.<br />
+          Avoid red hazards. Collect cyan crystals and gates for multipliers.
+        </p>
+        <button id="start-button" type="button">Launch Run</button>
+      </div>
+
+      <div id="game-over" class="overlay" aria-hidden="true">
+        <h2>Shattered</h2>
+        <p id="game-over-copy">You hit an obstacle.</p>
+        <button id="restart-button" type="button">Run Again</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
